@@ -1,0 +1,393 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+header {
+  background-image: url("/img/Bg (3).png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 4rem;
+}
+header nav a {
+  text-decoration: none;
+  color: white;
+}
+header nav .links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+header nav .btn-1 {
+  padding: 12px;
+  width: 154px;
+  height: 50px;
+  border-radius: 40px;
+  border: none;
+  background: #b85c38;
+  color: white;
+}
+header .text {
+  text-align: center;
+  padding: 50px;
+  margin-top: 100px;
+}
+header .text h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 72px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  box-shadow: 4px 2px 4px 0px rgba(0, 0, 0, 0.2509803922);
+}
+header .text p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+header .btn-2 {
+  padding: 18px;
+  width: 167px;
+  height: 63px;
+  border-radius: 40px;
+  border: none;
+  background: #b85c38;
+  color: white;
+}
+header .btn-3 {
+  padding: 18px;
+  width: 167px;
+  height: 63px;
+  border-radius: 40px;
+  border: none;
+  border: 2px solid #ffffff;
+  background: #ffffff;
+}
+
+.container {
+  margin-top: 100px;
+  padding: 40px;
+}
+.container .texxt {
+  text-align: center;
+}
+.container .texxt h3 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 64px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #2d2424;
+}
+.container .texxt p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bdbdbd;
+}
+.container .rockett {
+  display: grid;
+  grid-template-columns: repeat(3, 6fr);
+  padding: 40px;
+  margin-top: 100px;
+  text-align: center;
+  gap: 40px;
+}
+.container .rocket h4 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #b85c38;
+}
+.container .rocket span {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bdbdbd;
+}
+
+.times {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.times .time h2 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 48px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #5c3d2e;
+}
+.times .time p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #5c3d2e;
+}
+.times .time span {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #2d2424;
+}
+
+.qualitys {
+  margin-top: 100px;
+  padding: 40px;
+}
+.qualitys .quality h5 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 64px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #2d2424;
+}
+.qualitys .quality p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bdbdbd;
+}
+.qualitys .cards {
+  display: grid;
+  grid-template-columns: repeat(2, 4fr);
+  padding: 40px;
+  gap: 40px;
+  margin-top: 100px;
+}
+.qualitys .cardss {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.qualitys .cardss h3 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.qualitys .span-1 {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: #bdbdbd;
+}
+.qualitys .span-2 {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #b85c38;
+}
+
+.nassa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 4rem;
+  gap: 0px;
+  background: #f7f9fc;
+}
+.nassa .nasa h3 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 48px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #333333;
+}
+.nassa .nasa p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #bdbdbd;
+}
+.nassa .btn-4 {
+  padding: 18px;
+  width: 156px;
+  height: 63px;
+  border-radius: 40px;
+  border: none;
+  background: #b85c38;
+  color: white;
+}
+.nassa .nasaimg {
+  box-shadow: 4px 4px 40px 0px rgba(0, 0, 0, 0.1215686275);
+  background: #ffffff;
+  width: 350px;
+  height: 600px;
+  border-radius: 8px;
+  padding: 0px;
+}
+.nassa .nasaimg h4 {
+  padding: 20px;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 30px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #333333;
+}
+.nassa .span-3 {
+  padding: 20px;
+  color: #bdbdbd;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.nassa .span-4 {
+  padding: 20px;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #b85c38;
+}
+
+.comenttt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 100px;
+  text-align: center;
+}
+.comenttt .coment h6 {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #333333;
+}
+
+footer {
+  background: #2d2424;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 4rem;
+  gap: 40px;
+}
+footer .logo p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+footer .fot-1 h4 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+footer .fot-1 span {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 200%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+footer .input {
+  background: rgba(255, 255, 255, 0.1803921569);
+  width: 445.3092346191px;
+  height: 180px;
+  border-radius: 8px;
+  padding: 40px;
+}
+footer .input h5 {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+footer input {
+  padding: 15px;
+  width: 287.199432373px;
+  height: 48px;
+  border-radius: 4px;
+  border: none;
+  background: #FFFFFF;
+}
+
+/*# sourceMappingURL=main.css.map */
